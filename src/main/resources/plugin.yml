@@ -15,5 +15,5 @@ commands:
 permissions:
   ArmorStandGUIPlugin.open:
     default: op
-  ArmorStandGUIPlugin.use:
+  ArmorStandGUIPlugin.give:
     default: op

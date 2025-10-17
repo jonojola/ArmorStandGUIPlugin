@@ -20,8 +20,12 @@ public class ArmorStandMenuCommand implements CommandExecutor {
 
         if (commandSender instanceof Player p){
 
-            OpenMenu menu = new OpenMenu(plugin);
-            menu.OpenCreatMenu(p);
+            if (p.hasPermission("ArmorStandGUIPlugin.open")){
+
+                OpenMenu menu = new OpenMenu(plugin);
+                menu.OpenCreatMenu(p);
+
+            }
 
         }
 

@@ -24,24 +24,28 @@ public class CreateArmorstandUseListener implements Listener {
     @EventHandler
     public void onCreateArmorstandUse(PlayerInteractEvent e) {
 
-        if (e.getAction().equals(Action.RIGHT_CLICK_AIR) || e.getAction().equals(Action.RIGHT_CLICK_BLOCK)){
+        Player p = e.getPlayer();
+        if (p.hasPermission("ArmorStandGUIPlugin.open")){
 
-            Player p = e.getPlayer();
-            ItemStack createArmorstand = e.getItem();
-            String s = ChatColor.translateAlternateColorCodes('&', plugin.getConfig().getString("create-armorstand-item-name"));
+            if (e.getAction().equals(Action.RIGHT_CLICK_AIR) || e.getAction().equals(Action.RIGHT_CLICK_BLOCK)){
 
-            if (createArmorstand == null) {
-                return;
-            }
+                ItemStack createArmorstand = e.getItem();
+                String s = ChatColor.translateAlternateColorCodes('&', plugin.getConfig().getString("create-armorstand-item-name"));
 
-            if (!createArmorstand.hasItemMeta()) {
-                return;
-            }
+                if (createArmorstand == null) {
+                    return;
+                }
 
-            if (createArmorstand.getItemMeta().getDisplayName().equals(s)){
+                if (!createArmorstand.hasItemMeta()) {
+                    return;
+                }
 
-                e.setCancelled(true);
-                menu.OpenCreatMenu(p);
+                if (createArmorstand.getItemMeta().getDisplayName().equals(s)){
+
+                    e.setCancelled(true);
+                    menu.OpenCreatMenu(p);
+
+                }
 
             }
 

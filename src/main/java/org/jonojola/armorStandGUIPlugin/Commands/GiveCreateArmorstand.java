@@ -26,18 +26,22 @@ public class GiveCreateArmorstand implements CommandExecutor {
 
         if (commandSender instanceof Player p){
 
-            if (p.getInventory().firstEmpty() == -1) {
-                p.sendMessage(ChatColor.RED + "背包已满，无法给予物品");
-                return true;
+            if (p.hasPermission("ArmorStandGUIPlugin.give")){
+
+                if (p.getInventory().firstEmpty() == -1) {
+                    p.sendMessage(ChatColor.RED + "背包已满，无法给予物品");
+                    return true;
+                }
+
+                ItemStack createarmorstand = new ItemStack(Material.ARMOR_STAND);
+                ItemMeta createarmorstandItemMeta = createarmorstand.getItemMeta();
+                createarmorstandItemMeta.setDisplayName(ChatColor.translateAlternateColorCodes('&', plugin.getConfig().getString("create-armorstand-item-name")));
+                createarmorstandItemMeta.setLore(List.of("右键开启自定义盔甲架界面"));
+                createarmorstand.setItemMeta(createarmorstandItemMeta);
+
+                p.getInventory().addItem(createarmorstand);
+
             }
-
-            ItemStack createarmorstand = new ItemStack(Material.ARMOR_STAND);
-            ItemMeta createarmorstandItemMeta = createarmorstand.getItemMeta();
-            createarmorstandItemMeta.setDisplayName(ChatColor.translateAlternateColorCodes('&', plugin.getConfig().getString("create-armorstand-item-name")));
-            createarmorstandItemMeta.setLore(List.of("右键开启自定义盔甲架界面"));
-            createarmorstand.setItemMeta(createarmorstandItemMeta);
-
-            p.getInventory().addItem(createarmorstand);
 
         }
 

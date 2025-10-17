@@ -1,0 +1,19 @@
+name: ArmorStandGUIPlugin
+version: '1.0-SNAPSHOT'
+main: org.jonojola.armorStandGUIPlugin.ArmorStandGUIPlugin
+api-version: '1.21'
+commands:
+  armorstandmenu:
+    discription: 打开客制盔甲架GUI
+    usage: /<command>
+  cleaninvisiblearmorstand:
+    discription: 清理所有不可见的盔甲架(已停用)
+    usage: /<command>
+  givecreatearmorstanditem:
+    discription: 获取创建盔甲架道具
+    usage: /<command>
+permissions:
+  ArmorStandGUIPlugin.open:
+    default: op
+  ArmorStandGUIPlugin.give:
+    default: op
