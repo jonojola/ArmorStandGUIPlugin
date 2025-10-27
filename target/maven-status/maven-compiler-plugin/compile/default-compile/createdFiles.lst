@@ -1,5 +1,6 @@
 org\jonojola\armorStandGUIPlugin\Event\MenuHandler$1.class
 org\jonojola\armorStandGUIPlugin\Commands\ArmorStandMenuCommand.class
+org\jonojola\armorStandGUIPlugin\Event\EnchantmentMenuHandler.class
 org\jonojola\armorStandGUIPlugin\ArmorStandGUIPlugin.class
 org\jonojola\armorStandGUIPlugin\Event\MenuHandler.class
 org\jonojola\armorStandGUIPlugin\Commands\CleanArmorstandCommand.class

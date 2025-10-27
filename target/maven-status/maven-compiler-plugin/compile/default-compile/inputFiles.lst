@@ -3,5 +3,6 @@ D:\mc\Plugins\ArmorStandGUIPlugin\src\main\java\org\jonojola\armorStandGUIPlugin
 D:\mc\Plugins\ArmorStandGUIPlugin\src\main\java\org\jonojola\armorStandGUIPlugin\Commands\CleanArmorstandCommand.java
 D:\mc\Plugins\ArmorStandGUIPlugin\src\main\java\org\jonojola\armorStandGUIPlugin\Commands\GiveCreateArmorstand.java
 D:\mc\Plugins\ArmorStandGUIPlugin\src\main\java\org\jonojola\armorStandGUIPlugin\Event\CreateArmorstandUseListener.java
+D:\mc\Plugins\ArmorStandGUIPlugin\src\main\java\org\jonojola\armorStandGUIPlugin\Event\EnchantmentMenuHandler.java
 D:\mc\Plugins\ArmorStandGUIPlugin\src\main\java\org\jonojola\armorStandGUIPlugin\Event\MenuHandler.java
 D:\mc\Plugins\ArmorStandGUIPlugin\src\main\java\org\jonojola\armorStandGUIPlugin\MenuManager\OpenMenu.java
